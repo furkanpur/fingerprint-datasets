@@ -22,6 +22,7 @@ This repository does not store, modify, or redistribute any biometric dataset.
 
 | Dataset / Database | Official Access Link |
 |--------------------|----------------------|
+| **LivDet – Liveness Detection Competitions** | https://livdet.org/registration.php |
 | **NIST Special Database 302** | https://nigos.nist.gov/datasets/sd302/request |
 | **NIST Special Database 301** | https://nigos.nist.gov/datasets/sd301/request |
 | **UareU Sample DB** | https://www.neurotechnology.com/download/UareU_sample_DB.zip |
