@@ -28,6 +28,7 @@ This repository does not store, modify, or redistribute any biometric dataset.
 | **UareU Sample DB** | https://www.neurotechnology.com/download/UareU_sample_DB.zip |
 | **CrossMatch Sample DB** | https://www.neurotechnology.com/download/CrossMatch_Sample_DB.zip |
 | **PolyU Contactless Fingerprint Database** | http://www4.comp.polyu.edu.hk/~csajaykr/myhome/database_request/ContactlessFP/ |
+| **RidgeBase Benchmark Dataset** | https://www.buffalo.edu/cubs/research/datasets/ridgebase-benchmark-dataset.html |
 | **FVC2000** | http://bias.csr.unibo.it/fvc2000/download.asp |
 | **FVC2002** | http://bias.csr.unibo.it/fvc2002/download.asp |
 | **FVC2004** | http://bias.csr.unibo.it/fvc2004/download.asp |
